@@ -1,0 +1,9 @@
+service: nice-score
+version: 1.8.0
+source:
+  repo: santaops-services
+  tag: nice-score-v1.8.0
+  commit: 81bc3439acf71ef8d9ebde4ca065dca0af5f994c
+config:
+  nice_score:
+    engine: v1

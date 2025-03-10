@@ -1,0 +1,3 @@
+# nice-score base configuration (all environments). Environments override or add keys.
+nice_score:
+  engine: v1      # read by 2.x; 1.8.x ships the v1 rules only
