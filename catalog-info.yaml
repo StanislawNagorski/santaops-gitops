@@ -1,0 +1,41 @@
+# Service ownership as recorded by the Elf Design Authority (catalog version 7).
+# Ticket assignees and old team pages are not ownership evidence.
+apiVersion: backstage.io/v1alpha1
+kind: System
+metadata:
+  name: santaops
+  description: Digital Workshop (fictional training simulation)
+spec:
+  owner: elf-design-authority
+---
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: child-registry
+  description: Canonical child IDs, aliases, merges (formerly "Elf Census")
+spec: {type: service, lifecycle: production, owner: team-12, system: santaops}
+---
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: nice-score
+  description: Classification and overrides (formerly "Naughty-o-Meter")
+spec: {type: service, lifecycle: production, owner: team-11, system: santaops}
+---
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: wish-intake
+  description: Letters, validation, effective wishes (formerly "Letterbox")
+spec: {type: service, lifecycle: production, owner: team-7, system: santaops}
+---
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: gift-handover
+  description: Demand, stock, allocation, handoff (formerly "Chimney Gate")
+  annotations:
+    santaops/ownership-decision: ADR-005
+    santaops/owner-effective-from: "2026-06-01"
+    santaops/previous-owner: team-7 (until 2026-05-31)
+spec: {type: service, lifecycle: production, owner: team-4, system: santaops}
