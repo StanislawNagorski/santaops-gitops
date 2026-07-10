@@ -1,3 +1,5 @@
 # nice-score base configuration (all environments). Environments override or add keys.
+# Keys not set in an environment fall back to the code defaults of the deployed tag.
 nice_score:
-  engine: v1      # read by 2.x; 1.8.x ships the v1 rules only
+  engine: v1
+  positive_category_cap: 10
