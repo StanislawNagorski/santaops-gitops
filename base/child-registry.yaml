@@ -1,0 +1,3 @@
+# child-registry base configuration (all environments).
+child_registry:
+  api_versions_served: [v2, v3]
