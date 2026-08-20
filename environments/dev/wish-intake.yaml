@@ -1,0 +1,9 @@
+service: wish-intake
+version: 2.3.0
+source:
+  repo: santaops-services
+  tag: wish-intake-v2.3.0
+  commit: 6882735447994fac543a647869f7fadab49f2a01
+config:
+  wish_intake:
+    parent_validation: "on"

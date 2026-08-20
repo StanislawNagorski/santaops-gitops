@@ -1,0 +1,5 @@
+# wish-intake base configuration (all environments).
+wish_intake:
+  wishes_counted_top: 3
+  premium_quantity_cap: 1
+  registry_api: v3
