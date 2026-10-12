@@ -1,0 +1,4 @@
+# gift-handover base configuration (all environments).
+gift_handover:
+  registry_api: v3
+  nice_score_endpoint: /v1/children/{id}/classification
