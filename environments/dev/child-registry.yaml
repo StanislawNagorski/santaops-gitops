@@ -1,9 +1,9 @@
 service: child-registry
-version: 3.3.0
+version: 3.4.0
 source:
   repo: santaops-services
-  tag: child-registry-v3.3.0
-  commit: bd08b00489252ccbcc80dc3bdf48f2b1db3ac9b9
+  tag: child-registry-v3.4.0
+  commit: 57cfd7e00b92f78bda453b5f3c198ebb9296d997
 config:
   child_registry:
     alias_resolution: effective_only
