@@ -1,10 +1,11 @@
 service: gift-handover
-version: 1.6.2
+version: 1.7.0
 source:
   repo: santaops-services
-  tag: gift-handover-v1.6.2
-  commit: 0826a568fd7c80316d5b24250f4b8cbc9a3b7349
+  tag: gift-handover-v1.7.0
+  commit: 4d55cfdfe3eb2f1059faed18a630712c4792a991
 config:
   gift_handover:
     premium_allocation: adr008
     handoff_cutoff: 2026-12-12
+    chimney_less_delivery: "off"
