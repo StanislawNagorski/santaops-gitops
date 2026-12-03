@@ -4,7 +4,7 @@ apiVersion: backstage.io/v1alpha1
 kind: System
 metadata:
   name: santaops
-  description: Digital Workshop (fictional training simulation)
+  description: Digital Workshop
 spec:
   owner: elf-design-authority
 ---

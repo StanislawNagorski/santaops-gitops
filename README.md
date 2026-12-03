@@ -1,6 +1,6 @@
 # santaops-gitops
 
-Environment configuration and deployment history of the fictional Digital Workshop (SantaOps training simulation; no real customer, company or person is depicted).
+Environment configuration and deployment history of the Digital Workshop (SantaOps).
 
 This repository records what is deployed where. Application code lives in `santaops-services`; a tag there is only a candidate until a commit here points an environment at it.
 
